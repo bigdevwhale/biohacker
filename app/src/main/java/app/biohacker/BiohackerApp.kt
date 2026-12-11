@@ -50,6 +50,10 @@ class BiohackerApp : Application() {
             container.repo.refresh()
             container.sfx.load()
         }
+        // the widget follows the lab: a tick in the app, a new trial or a reading redraws it (#1)
+        container.scope.launch {
+            container.repo.state.collect { s -> if (s != null) runCatching { app.biohacker.widget.TrialsWidget.draw(this@BiohackerApp, s) } }
+        }
     }
 }
 

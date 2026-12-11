@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A finished trial: a green lamp instead of a box, its protocol waits in the lab. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:inset="8dp">
+    <shape android:shape="oval">
+        <solid android:color="#FF5BE39A" />
+    </shape>
+</inset>

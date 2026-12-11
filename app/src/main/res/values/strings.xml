@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Biohacker</string>
+    <string name="widget_label">Today\'s trials</string>
+    <string name="widget_desc">Mods on trial: tick off what\'s done right from the home screen</string>
+    <string name="widget_title">TRIALS · TODAY</string>
+    <string name="widget_empty">No trials. Put a mod on trial in the lab.</string>
+    <string name="widget_day">%1$s · day %2$d of %3$d</string>
+    <string name="widget_ready">%1$s · trial over</string>
+    <string name="widget_readings_due">▸ Today\'s readings not taken</string>
+    <string name="widget_readings_done">✓ Readings taken</string>
 </resources>

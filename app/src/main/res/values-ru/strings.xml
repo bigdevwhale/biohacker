@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Биохакер</string>
+    <string name="widget_label">Испытания на сегодня</string>
+    <string name="widget_desc">Моды на испытании: отметь сделанное прямо с рабочего стола</string>
+    <string name="widget_title">ИСПЫТАНИЯ · СЕГОДНЯ</string>
+    <string name="widget_empty">Испытаний нет. Поставь мод на испытание в лаборатории.</string>
+    <string name="widget_day">%1$s · день %2$d из %3$d</string>
+    <string name="widget_ready">%1$s · испытание окончено</string>
+    <string name="widget_readings_due">▸ Показания за сегодня не сняты</string>
+    <string name="widget_readings_done">✓ Показания сняты</string>
 </resources>

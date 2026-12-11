@@ -6,6 +6,17 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.1.0] - 2026-12-11
+
+### Added
+- **A home-screen widget with today's trials (#1).** Every mod on trial with its day, in a list that scrolls; tap a row to tick it done for today, tap again to undo. A finished trial shows a green lamp. Below, whether today's readings are taken; the title and that line open the app. The widget follows the lab at once and turns the day over by itself.
+
+<!-- tg
+Новый виджет «Испытания на сегодня»: все моды на испытании с днём из 14, список листается.
+Нажми на строку – мод отмечен сделанным за сегодня, приложение открывать не нужно.
+Внизу видно, сняты ли сегодняшние показания.
+-->
+
 ## [1.0.1] - 2026-10-25
 
 ### Added
